@@ -4,50 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "e7dcf810c46ded8e",
+        "id": "edf5ef383a68d88d",
         "type": "tabs",
         "children": [
           {
-            "id": "9ac8464ed56f9d65",
+            "id": "ec90cdf8750c6626",
             "type": "leaf",
-            "pinned": true,
             "state": {
-              "type": "terminal:terminal",
+              "type": "markdown",
               "state": {
-                "terminal:terminal": {
-                  "cwd": "D:\\reenactor",
-                  "focus": false,
-                  "profile": {
-                    "args": [],
-                    "environment": [],
-                    "executable": "C:\\Windows\\System32\\cmd.exe",
-                    "followTheme": true,
-                    "name": "",
-                    "platforms": {
-                      "win32": true
-                    },
-                    "pythonExecutable": "",
-                    "restoreHistory": false,
-                    "rightClickAction": "copyPaste",
-                    "successExitCodes": [
-                      "0",
-                      "SIGINT",
-                      "SIGTERM"
-                    ],
-                    "terminalOptions": {
-                      "documentOverride": null
-                    },
-                    "type": "integrated",
-                    "win32Backend": "conpty"
-                  },
-                  "profileSourceId": "win32IntegratedDefault",
-                  "serial": null,
-                  "userTitle": ""
-                }
+                "file": "Clippings/113. Энергия в системном проявлении.md",
+                "mode": "source",
+                "source": false
               },
-              "pinned": true,
-              "icon": "terminal:tab-bezel",
-              "title": "OpenCode"
+              "icon": "lucide-file",
+              "title": "113. Энергия в системном проявлении"
             }
           }
         ]
@@ -188,6 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Clippings/113. Энергия в системном проявлении.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -201,8 +173,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 321.5,
-    "collapsed": true
+    "width": 321.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -217,8 +188,18 @@
       "obsidian-excalidraw-plugin:Создать новый чертеж": false
     }
   },
-  "active": "9ac8464ed56f9d65",
+  "active": "ec90cdf8750c6626",
   "lastOpenFiles": [
+    "wiki/concepts/Луч.md",
+    "wiki/concepts/Числа-как-качества.md",
+    "wiki/concepts/Потолок-частот.md",
+    "wiki/concepts/Псевдонастоящее.md",
+    "wiki/concepts/Геометрия-информации.md",
+    "wiki/concepts/Хранилища-информации.md",
+    "wiki/concepts/Оболочка-смысла.md",
+    "wiki/concepts/Первичное-кольцо-информационных-процессов.md",
+    "raw/sources/112 семинар. Информация как системное проявление. Часть 2.md",
+    "raw/sources/111 семинар. Информация как системное проявление. Часть 1.md",
     "wiki/sources/2026-11-22-seminar-110.md",
     "wiki/concepts/Фрагментация-событий.md",
     "wiki/concepts/Чтение-слов-с-обоих-концов.md",
@@ -234,17 +215,7 @@
     "wiki/concepts/Буква.md",
     "wiki/concepts/Букварь.md",
     "raw/sources/110 семинар. Азбука, буквица, буквы как этапы формирования пространства.md",
-    "raw/sources/111 семинар. Информация как системное проявление. Часть 1.md",
     "Clippings/111 семинар. Информация как системное проявление. Часть 1.md",
-    "wiki/concepts/Карты-Таро.md",
-    "wiki/concepts/Обезличивание.md",
-    "wiki/concepts/Наглость.md",
-    "wiki/concepts/Марионетка.md",
-    "wiki/concepts/Качества-выживания.md",
-    "wiki/concepts/Фашизм.md",
-    "wiki/sources/2026-11-20-seminar-109.md",
-    "raw/sources/109 семинар. Фашизм как системное проявление.md",
-    "wiki/concepts/Логика-практики.md",
     "raw/sources/Текстовый документ.txt",
     "Без названия.base",
     "tmp-ingest86-rootidx.js",
