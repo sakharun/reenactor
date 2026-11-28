@@ -4,50 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "171d7211982ed0b0",
+        "id": "9062f3cf1554c4b4",
         "type": "tabs",
         "children": [
           {
-            "id": "274d9a2478dd2dd0",
+            "id": "920d77ffaee57470",
             "type": "leaf",
-            "pinned": true,
             "state": {
-              "type": "terminal:terminal",
+              "type": "markdown",
               "state": {
-                "terminal:terminal": {
-                  "cwd": "D:\\reenactor",
-                  "focus": false,
-                  "profile": {
-                    "args": [],
-                    "environment": [],
-                    "executable": "C:\\Windows\\System32\\cmd.exe",
-                    "followTheme": true,
-                    "name": "",
-                    "platforms": {
-                      "win32": true
-                    },
-                    "pythonExecutable": "",
-                    "restoreHistory": false,
-                    "rightClickAction": "copyPaste",
-                    "successExitCodes": [
-                      "0",
-                      "SIGINT",
-                      "SIGTERM"
-                    ],
-                    "terminalOptions": {
-                      "documentOverride": null
-                    },
-                    "type": "integrated",
-                    "win32Backend": "conpty"
-                  },
-                  "profileSourceId": "win32IntegratedDefault",
-                  "serial": null,
-                  "userTitle": ""
-                }
+                "file": "wiki/sources/2026-06-12-zanyatie-1.md",
+                "mode": "source",
+                "source": false
               },
-              "pinned": true,
-              "icon": "terminal:tab-bezel",
-              "title": "OC | Понятия семинара 114 в хранилище"
+              "icon": "lucide-file",
+              "title": "2026-06-12-zanyatie-1"
             }
           }
         ]
@@ -109,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 435.5,
-    "collapsed": true
+    "width": 435.5
   },
   "right": {
     "id": "3e861047eead8056",
@@ -217,8 +187,17 @@
       "obsidian-excalidraw-plugin:Создать новый чертеж": false
     }
   },
-  "active": "274d9a2478dd2dd0",
+  "active": "920d77ffaee57470",
   "lastOpenFiles": [
+    "wiki/sources/2026-06-12-zanyatie-1.md",
+    "wiki/sources/2026-06-12-nachalo.md",
+    "wiki/sources/2026-06-12-integration.md",
+    "wiki/concepts/внутренняя-культура.md",
+    "wiki/sources/2026-06-12-zanyatie-3.md",
+    "raw/sources/3 занятие. Внутренняя и внешняя культура. Траектория. Время, место, интенсивность. Суть.  Я. Бог. Интерес.md",
+    "raw/sources/115 семинар. Одно из проявлений работы общественной нейросети в событии — война. Часть 1.md",
+    "wiki/concepts/Общественная-нейросеть.md",
+    "wiki/sources/2026-11-27-seminar-115.md",
     "wiki/concepts/Личный-контакт.md",
     "wiki/concepts/Четыре-оболочки.md",
     "wiki/concepts/Пантеон-богов.md",
@@ -236,15 +215,6 @@
     "wiki/concepts/Кольцо-как-организм.md",
     "wiki/concepts/Четыре-режима-взаимодействия.md",
     "wiki/concepts/Солнце-граница-миров.md",
-    "wiki/concepts/Закон-сохранения-энергии.md",
-    "wiki/concepts/Лишение-намерения.md",
-    "wiki/concepts/Притяжение-потенциалов.md",
-    "wiki/concepts/Потоки-потенциалов.md",
-    "wiki/concepts/Информационно-энергетическая-связка.md",
-    "wiki/concepts/Четыре-основных-элемента.md",
-    "wiki/concepts/Первичная-энергия.md",
-    "wiki/sources/2026-11-25-seminar-113.md",
-    "raw/sources/113. Энергия в системном проявлении.md",
     "raw/sources/Текстовый документ.txt",
     "Без названия.base",
     "tmp-ingest86-rootidx.js",
