@@ -8,17 +8,53 @@
         "type": "tabs",
         "children": [
           {
-            "id": "920d77ffaee57470",
+            "id": "c60026df707c3e31",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/sources/2026-06-12-zanyatie-1.md",
+                "file": "raw/sources/1 занятие. База. Луч. Суть. Высшее Я. Личность. Качество. ( буквы).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-06-12-zanyatie-1"
+              "title": "1 занятие. База. Луч. Суть. Высшее Я. Личность. Качество. ( буквы)"
+            }
+          },
+          {
+            "id": "2ab387c873c948e1",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/осознанность.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "осознанность"
+            }
+          },
+          {
+            "id": "3b014e4b1e45334f",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Антимир-информация-Наш мир-информация.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Антимир-информация-Наш мир-информация"
+            }
+          },
+          {
+            "id": "e21b0a54baba7b28",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Суть, Высшее Я.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Суть, Высшее Я"
             }
           }
         ]
@@ -80,7 +116,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 435.5
+    "width": 200
   },
   "right": {
     "id": "3e861047eead8056",
@@ -115,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "82 занятие. Культура и искусство.md",
+                "file": "raw/sources/1 занятие. База. Луч. Суть. Высшее Я. Личность. Качество. ( буквы).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -131,7 +167,7 @@
               "state": {
                 "sortOrder": "frequency",
                 "useHierarchy": true,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
@@ -158,6 +194,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "raw/sources/1 занятие. База. Луч. Суть. Высшее Я. Личность. Качество. ( буквы).md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -165,14 +202,23 @@
               "icon": "lucide-list",
               "title": "Структура"
             }
+          },
+          {
+            "id": "8dbf61626b6c2545",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw-sidepanel",
+              "state": {},
+              "icon": "excalidraw-icon",
+              "title": "Excalidraw Sidepanel"
+            }
           }
         ],
         "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 321.5,
-    "collapsed": true
+    "width": 302.83331298828125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -187,9 +233,24 @@
       "obsidian-excalidraw-plugin:Создать новый чертеж": false
     }
   },
-  "active": "920d77ffaee57470",
+  "active": "c60026df707c3e31",
   "lastOpenFiles": [
+    "Excalidraw/осознанность.md",
+    "raw/sources/1 занятие. База. Луч. Суть. Высшее Я. Личность. Качество. ( буквы).md",
+    "Excalidraw/Антимир-информация-Наш мир-информация.md",
+    "Excalidraw/Суть, Высшее Я.md",
+    "Excalidraw/Антимир и наш мир.md",
+    "Excalidraw/Два мира-Зазеркалье и наш мир.md",
+    "Excalidraw/Круг событий(проблем).md",
+    "Excalidraw/волны в кольцах.md",
+    "Excalidraw/Призма.md",
+    "Excalidraw/чакры.md",
+    "Высшая Я.md",
+    "Clippings/вложенные файлы/схемаЗнаний.png",
+    "Clippings/вложенные файлы/Pasted image 20260623103831.png",
+    "Excalidraw/Drawing 2026-09-03 09.18.06.excalidraw.md",
     "wiki/sources/2026-06-12-zanyatie-1.md",
+    "wiki/entities/Суть.md",
     "wiki/sources/2026-06-12-nachalo.md",
     "wiki/sources/2026-06-12-integration.md",
     "wiki/concepts/внутренняя-культура.md",
@@ -202,19 +263,6 @@
     "wiki/concepts/Четыре-оболочки.md",
     "wiki/concepts/Пантеон-богов.md",
     "wiki/sources/2026-11-26-seminar-114.md",
-    "raw/sources/114 семинар. О карме под другим углом.md",
-    "wiki/log.md",
-    "wiki/index.md",
-    "wiki/overview.md",
-    "overview.md",
-    "log.md",
-    "index.md",
-    "wiki/concepts/Иллюзия-принадлежности.md",
-    "wiki/concepts/Зона-исследования.md",
-    "wiki/concepts/Потенциал-по-предназначению.md",
-    "wiki/concepts/Кольцо-как-организм.md",
-    "wiki/concepts/Четыре-режима-взаимодействия.md",
-    "wiki/concepts/Солнце-граница-миров.md",
     "raw/sources/Текстовый документ.txt",
     "Без названия.base",
     "tmp-ingest86-rootidx.js",
@@ -227,8 +275,6 @@
     "tmp-ingest86-data3.js",
     "вложенные файлы/схемаЗнаний.png",
     "вложенные файлы/Pasted image 20260623103831.png",
-    "Clippings/вложенные файлы/схемаЗнаний.png",
-    "Clippings/вложенные файлы/Pasted image 20260623103831.png",
     "Без названия.canvas",
     "Заветное желание.canvas"
   ]
